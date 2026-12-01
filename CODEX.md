@@ -3,8 +3,8 @@
 This repository now packages the same local OCRDeskew helpers for both Claude
 Code and Codex. The existing Claude install commands remain unchanged.
 
-The portable root `plugin.json` exposes five Codex skills: `ocrdeskew`,
-`ocr-audit`, `ocr-batch`, `ocr-unlock`, and `ocr-triage`. Both integrations use
+The portable root `plugin.json` exposes `ocrdeskew`, `ocr-audit`, `ocr-batch`, `ocr-unlock`,
+`ocr-triage`, and `ocr-ai-vision`. Both integrations use
 the Python helpers in `claude-plugin/skills/ocrdeskew/scripts/`; there is no
 second OCR implementation or duplicated helper tree.
 
@@ -37,7 +37,12 @@ $ocr-audit Assess ./production without changing originals.
 $ocr-batch Repair ./production using balanced quality, working copies in ./repaired, and parallel processing.
 $ocr-unlock Write unlocked copies of the PDFs in ./production.
 $ocr-triage Review ./ocr-report.json and recommend next steps.
+$ocr-ai-vision ./ocrdeskew-ai-manifest.json
 ```
+
+With `$ocr-ai-vision`, you can also paste the desktop **Copy AI Prompt** directly
+into the conversation. It runs independently of audit and batch. The viewer gets
+only the exact pages you approve, rendered locally from the named OCR PDF.
 
 These are skills, not Claude's `/ocr-*` slash commands. The triage workflow is
 a skill rather than a Claude-specific subagent. Capability and shared helpers

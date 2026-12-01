@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ocrdeskew",
-  "version": "0.1.0",
-  "description": "Local OCRDeskew workflows for audit, batch OCR, PDF unlocking, parallel processing, and result triage.",
+  "version": "0.2.0",
+  "description": "Local OCRDeskew workflows for audit, batch OCR, PDF unlocking, parallel processing, result triage, and optional AI vision.",
   "author": {
     "name": "Daniel Hackworth",
     "url": "https://ocrdeskew.com",
@@ -24,7 +24,7 @@
       "interface": {
         "displayName": "OCRDeskew",
         "shortDescription": "Local OCR and PDF repair",
-        "longDescription": "Drive the installed OCRDeskew CLI, including parallel batch processing, PDF unlocking, and failure triage. Requires local command execution; OCR requires an OCRDeskew trial or license.",
+        "longDescription": "Drive the installed OCRDeskew CLI, including parallel batch processing, PDF unlocking, and failure triage. Optional AI vision reads only page images you approve. Requires local command execution; OCR requires an OCRDeskew trial or license.",
         "developerName": "Daniel Hackworth",
         "category": "Productivity",
         "capabilities": [
@@ -43,7 +43,7 @@
         "supportURL": "https://ocrdeskew.com/contact"
       },
       "publication": {
-        "release_notes": "Initial public release with five desktop skills for local audits, OCR batch repair, PDF unlocking, parallel processing, and report triage."
+        "release_notes": "Local audits, OCR batch repair, PDF unlocking, parallel processing, report triage, and optional AI vision."
       }
     }
   }

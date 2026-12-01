@@ -1,7 +1,7 @@
 # OCRDeskew for Claude Code and Codex
 
 **Codex / ChatGPT desktop:** see [CODEX.md](CODEX.md) for the local plugin,
-installation, and equivalent audit, batch, unlock, and triage skills. Both
+installation, and equivalent audit, batch, unlock, triage, and AI vision skills. Both
 integrations share the processing helpers in this repository.
 
 The official [Claude Code](https://claude.com/claude-code) plugin for
@@ -9,7 +9,7 @@ The official [Claude Code](https://claude.com/claude-code) plugin for
 PDFs, clear PDF restrictions that block OCR, and process large batches in
 parallel across every core on the machine.
 
-Everything runs locally. No document leaves the computer.
+During OCR Audit and OCR Batch, OCRDeskew reads and processes documents locally. The assistant receives status metadata such as file names and OCR scores. Document images and extracted text stay on your device during these operations. AI Vision is optional and requires separate approval for the selected pages and provider.
 
 ## Install
 
@@ -39,8 +39,11 @@ nothing else.
 |---|---|
 | `/ocr-batch` | OCR and deskew a file or folder into searchable PDFs |
 | `/ocr-audit` | Report which files lack usable searchable text — read-only |
+| `/ocrdeskew:ai-vision` | Review exact desktop AI handoff pages with optional handwriting transcription |
 | `/ocr-unlock` | Clear PDF restrictions that block OCR |
 | `ocr-triage` agent | Classify a finished batch's failures and recommend next steps |
+
+Paste the desktop **Copy AI Prompt** with the AI Vision command to run it directly. Opt in before starting OCR Audit to get an AI Vision offer for low-confidence or handwriting pages.
 
 Plus the `ocrdeskew` skill, which triggers on its own when you describe what you
 want ("make this production searchable").

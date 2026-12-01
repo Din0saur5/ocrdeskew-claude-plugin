@@ -12,7 +12,10 @@ Thin orchestration layer around the installed `ocrdeskew` CLI. **Never implement
 ocrdeskew INPUT [INPUT ...] [--quality fast|balanced|thorough] [--lang eng] [--out PATH] [--json]
 ```
 
-Those five are the CLI's *entire* interface. It has no parallelism, no in-place mode, no unlock and no page-range flag — those live in this skill's scripts, which drive the real CLI.
+Recent versions also expose `--check-handwriting` for local page detection. It has no parallelism, no in-place mode, no unlock and no page-range flag — those live in this skill's scripts, which drive the real CLI.
+
+For a desktop **Copy AI Prompt** or post-audit vision review, follow the
+[AI Vision workflow](reference/ai-vision.md). It has its own page approval.
 
 ## Where the scripts are
 

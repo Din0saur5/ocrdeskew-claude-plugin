@@ -4,7 +4,7 @@ Drive [OCRDeskew](https://ocrdeskew.com) from Claude Code: repair OCR text layer
 produce searchable PDFs, clear PDF restrictions that block OCR, and process large
 batches in parallel across every core on the machine.
 
-Everything runs locally. No document leaves the computer.
+During OCR Audit and OCR Batch, OCRDeskew reads and processes documents locally. The assistant receives status metadata such as file names and OCR scores. Document images and extracted text stay on your device during these operations. AI Vision is optional and requires separate approval for the selected pages and provider.
 
 ## Install
 
@@ -39,6 +39,7 @@ If your trial or licence has lapsed, a run stops immediately with the licence me
 |---|---|
 | `/ocr-batch [path]` | OCR and deskew a file or folder into searchable PDFs |
 | `/ocr-audit [path]` | Report which files lack usable searchable text — read-only, repairs nothing |
+| `/ocrdeskew:ai-vision` | Review a pasted desktop AI prompt, saved AI manifest, or OCR Audit handoff |
 | `/ocr-unlock [path]` | Clear PDF restrictions that block OCR |
 
 You can also just describe what you want ("make this production searchable") — the
@@ -109,7 +110,7 @@ escalates on its own.
 ```
 claude-plugin/
 ├── .claude-plugin/plugin.json
-├── commands/           ocr-batch, ocr-audit, ocr-unlock
+├── commands/           ocr-batch, ocr-audit, ocr-unlock, ai-vision
 ├── agents/             ocr-triage
 └── skills/ocrdeskew/
     ├── SKILL.md
